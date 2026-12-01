@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F6FA">
+
+    <!-- Tiêu đề -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="QUẢN LÝ ĐƠN HÀNG"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#202124"
+        android:gravity="center"
+        android:padding="12dp"/>
+
+
+    <EditText
+        android:id="@+id/edtMaQuay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Mã quay do FDTAgent cấp"
+        android:singleLine="true"
+        android:inputType="text"
+        android:textColor="#D32F2F"
+        android:textStyle="bold"
+        android:backgroundTint="#D32F2F"/>
+
+    <!-- Tên khách -->
+    <EditText
+        android:id="@+id/edtTenKhach"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập tên khách hàng"
+        android:singleLine="true"
+        android:inputType="textCapWords"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Số lượng -->
+    <EditText
+        android:id="@+id/edtSoLuong"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập số ly (1 - 9)"
+        android:singleLine="true"
+        android:inputType="numberDecimal|numberSigned"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Nút thêm -->
+    <Button
+        android:id="@+id/btnThem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="THÊM ĐƠN HÀNG"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Đơn đang chọn -->
+    <TextView
+        android:id="@+id/txtDangChon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Đơn đang chọn: Chưa có"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#1565C0"
+        android:padding="12dp"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Danh sách đơn hàng -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvDon"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="8dp"/>
+
+
+</LinearLayout>
