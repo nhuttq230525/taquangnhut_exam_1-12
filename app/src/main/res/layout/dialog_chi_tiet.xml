@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="22dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CHI TIẾT ĐƠN HÀNG"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#1565C0"
+        android:gravity="center"
+        android:layout_marginBottom="18dp"/>
+
+    <TextView
+        android:id="@+id/dlgMaDon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mã đơn: D1"
+        android:textSize="16sp"/>
+
+    <TextView
+        android:id="@+id/dlgTenKhach"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tên khách: An"
+        android:textSize="16sp"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:id="@+id/dlgSoLuong"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Số lượng ban đầu: 2 ly"
+        android:textSize="16sp"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:id="@+id/dlgVietTat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tên viết tắt: A"
+        android:textSize="16sp"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:id="@+id/dlgPhanLoai"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nhóm: Đơn nhỏ"
+        android:textSize="16sp"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:id="@+id/dlgTienGoc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tiền gốc: 20.000đ"
+        android:textColor="#D32F2F"
+        android:textStyle="bold"
+        android:textSize="17sp"
+        android:layout_marginTop="14dp"/>
+
+    <Button
+        android:id="@+id/btnDong"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ĐÓNG"
+        android:layout_marginTop="18dp"/>
+</LinearLayout>
