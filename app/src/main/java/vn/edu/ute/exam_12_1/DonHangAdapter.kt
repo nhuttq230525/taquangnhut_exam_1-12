@@ -1,11 +1,10 @@
-package vn.edu.ute.exam_12_1.ui.theme
+package vn.edu.ute.exam_12_1
 
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
-import vn.edu.ute.exam_12_1.R
 import java.text.NumberFormat
 import java.util.Locale
 
@@ -71,4 +70,3 @@ class DonHangAdapter(
         return danhSach.size
     }
 }
-

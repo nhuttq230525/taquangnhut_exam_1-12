@@ -97,13 +97,9 @@ class MainActivity : AppCompatActivity() {
 
             edtSoLuong.requestFocus()
             return
-        } edtSoLuong.error =
-        "Số ly phải là số nguyên từ 1 đến 9"
+        }
 
-        edtSoLuong.requestFocus()
-        return
-    }
-    // Bước 3: Gọi extension viết tắt tên
+            // Bước 3: Gọi extension viết tắt tên
     val tenVietTat = tenKhach.vietTatTen_2114()
 
     // Bước 4: Gọi helper phân loại

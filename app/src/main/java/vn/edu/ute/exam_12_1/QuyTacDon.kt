@@ -1,4 +1,4 @@
-package vn.edu.ute.exam_12_1.ui.theme
+package vn.edu.ute.exam_12_1
 
 fun String.chuanHoaTen_2114() : String {
     return this.trim()
