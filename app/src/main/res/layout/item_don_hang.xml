@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="14dp"
+    android:layout_marginBottom="10dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/txtMaDon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mã đơn: D1"
+        android:textColor="#1565C0"
+        android:textStyle="bold"
+        android:textSize="17sp"/>
+
+    <TextView
+        android:id="@+id/txtTenKhach"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tên khách: An"
+        android:textSize="16sp"
+        android:layout_marginTop="5dp"/>
+
+    <TextView
+        android:id="@+id/txtSoLuong"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Số lượng: 2 ly"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/txtTienGoc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tiền gốc: 20.000đ"
+        android:textColor="#D32F2F"
+        android:textStyle="bold"
+        android:layout_marginTop="4dp"/>
+
+</LinearLayout>
